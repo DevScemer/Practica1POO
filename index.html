@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!--Zaizar Velasco Mauricio 2I-->
+    <!--Información de la página-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 1 - Zaizar</title>
+    <!--Enlaza la hoja de estilos css para aplicar los diseños a este html-->
+    <link rel="stylesheet" href="estiloIndex.css">
+    <!--Enlaza el archivo de funciones JS-->
+    <script src="funcionesIndex.js" defer></script>
+</head>
+<body>
+    <!--Contenido de la página-->
+    <div class="container">
+        <h1>Formulario de Registro</h1>
+        <!-- Contenedor del formulario: cada fila agrupa label + input -->
+        <div class="form-container">
+            <div class="form-row">
+                <label for="nombre">Nombre completo</label>
+                <input id="nombre" type="text" required>
+            </div>
+            <div class="form-row">
+                <label for="edad">Edad</label>
+                <input id="edad" type="number" min="0" max="120" required>
+            </div>
+            <div class="form-row">
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" type="email" required>
+            </div>
+            <div class="buttons">
+                <input id="registrarBtn" type="button" value="Registrar Datos">
+                <input id="borrarBtn" type="button" value="Borrar registros">
+            </div>
+        </div>
+
+
+    <!--Tabla donde se muestran los registros-->
+    <div id="registroContainer">
+        <h3>Datos registrados</h3>
+        <table id="registroTable" class="registro-table">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Edad</th>
+                    <th>Correo</th>
+                </tr>
+            </thead>
+            <tbody id="registroBody"></tbody>
+        </table>
+    </div>
+    
+</body>
+</html>

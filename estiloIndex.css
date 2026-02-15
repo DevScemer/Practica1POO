@@ -1,0 +1,56 @@
+/*Zaizar Velasco Mauricio 2I*/
+
+/*Estilo general del cuerpo de la pagina (fuente, fondo, color de letra)*/
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #222;
+  padding: 24px;
+}
+
+/*Contenedor del formulario*/
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(20, 30, 50, 0.08);
+}
+
+/*Título del formulario*/
+h1 { margin-top: 0; font-size: 1.4rem; color: #0b4766; }
+
+/*Acomodo de la fila del label*/
+.form-row { display: flex; flex-direction: column; margin-bottom: 10px; }
+label { font-weight: 600; margin-bottom: 6px; color: #334155; }
+
+/*Estilo de los inputs*/
+input[type="text"], input[type="number"], input[type="email"] {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+/*Contenedor y estilos de los botones*/
+.buttons { margin-top: 12px; display: flex; gap: 8px; }
+input[type="button"] { padding: 8px 12px; border-radius: 6px; border: none; cursor: pointer; font-weight: 600; }
+#registrarBtn { background: #0b78a0; color: #fff; }
+#borrarBtn { background: #e6eef6; color: #0b4766; }
+
+/*Sección de registros (al inicio no es visible)*/
+#registroContainer { margin-top: 1rem; display: none; }
+
+/*Estilo de la tabla de registros*/
+.registro-table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+.registro-table th, .registro-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e6eef6; }
+.registro-table thead th { background: linear-gradient(180deg,#0b78a0,#0a6a87); color: #fff; font-weight:700; }
+.registro-table tbody tr:nth-child(even) { background: #fbfdff; }
+.registro-table tbody tr:hover { background: #f1f8fb; }
+
+/*Para que sea responsivo en resoluciones más pequeñas*/
+@media (max-width: 420px) {
+  .container { padding: 12px; }
+  input[type="button"] { flex: 1 1 auto; }
+}
